@@ -8,6 +8,8 @@
 
 <br><br>
 
+<a href="https://github.com/folio-browser/desktop"><img src="assets/cards/folio.svg" width="99%" alt="Folio: web browser built on Firefox, for Windows, Linux and Android"></a>
+<br>
 <img src="assets/cards/label-pinned.svg" width="49%" alt="pinned"> <img src="assets/cards/label-more.svg" width="49%" alt="more">
 <br>
 <a href="https://github.com/SammyNashed/ratl"><img src="assets/cards/ratl.svg" width="49%" alt="RATL"></a> <a href="https://github.com/SammyNashed/chess-2"><img src="assets/cards/chess-2.svg" width="49%" alt="Chess 2.0"></a>
