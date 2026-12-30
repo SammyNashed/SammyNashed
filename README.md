@@ -18,7 +18,7 @@
 
 ## Emran
 
-<a href="https://emran-app.pages.dev"><img src="assets/shots/emran.webp" width="100%" alt="Emran on three phones: the Madinah mushaf, the home screen at night and the home screen by day"></a>
+<a href="https://emran-app.pages.dev"><img src="assets/shots/emran.webp" width="100%" alt="Emran on three phones: the Qur'an page, the home screen at Isha and the Hijri calendar"></a>
 
 **A companion for prayer and Qur'an, in Arabic and English.** Prayer times, the Madinah mushaf with tafsir, 11 reciters, sahih hadith, Qibla and 20 home-screen widgets. It works offline, with no account, no ads and no tracking. For Android, with a desktop version for Windows and Linux.
 
